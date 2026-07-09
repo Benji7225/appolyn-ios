@@ -1,0 +1,217 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.Appolyn-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/sources",
+      "importPath" : "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/Sources/Appolyn/Appolyn.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "Appolyn",
+      "moduleOutputPath" : "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Modules/Appolyn.swiftmodule",
+      "objects" : [
+        "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/Appolyn.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.13",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/include/Appolyn-Swift.h",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g"
+      ],
+      "outputFileMapPath" : "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/Appolyn.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Modules/Appolyn.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/Sources/Appolyn/Appolyn.swift"
+      ],
+      "tempsPath" : "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "Appolyn" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "Appolyn",
+      "-c",
+      "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/Sources/Appolyn/Appolyn.swift",
+      "-I",
+      "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.13",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/include/Appolyn-Swift.h",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "Appolyn" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/Sources/Appolyn/Appolyn.swift"
+        }
+      ],
+      "outputFilePath" : "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/sources"
+    },
+    "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

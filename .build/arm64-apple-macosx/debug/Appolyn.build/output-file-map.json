@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/primary.swiftdeps"
+  },
+  "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/Sources/Appolyn/Appolyn.swift": {
+    "dependencies": "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/Appolyn.d",
+    "object": "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/Appolyn.swift.o",
+    "swiftmodule": "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/Appolyn~partial.swiftmodule",
+    "swift-dependencies": "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/Appolyn.swiftdeps",
+    "diagnostics": "/private/tmp/claude-501/-Users-ordibenj-Downloads-jarvis-starter-kit/9255b522-53bc-43ae-81b8-13817bfaa888/scratchpad/appolyn-ios/.build/arm64-apple-macosx/debug/Appolyn.build/Appolyn.dia"
+  }
+}
